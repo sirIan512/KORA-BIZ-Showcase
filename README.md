@@ -1,3 +1,16 @@
+<p align="center">
+  <img src="./KORA%20BIZ%20All-in-One%20Business%20Platform.png" width="350" alt="KORA BIZ Logo">
+</p>
+
+<h1 align="center">KORA BIZ</h1>
+
+<p align="center">
+  Manage • Automate • Grow
+</p>
+
+<p align="center">
+  A Product of KORA SAAS | KORA GROUP
+</p>
 # KORA BIZ
 
 ### Smarter Business. Better Decisions.
