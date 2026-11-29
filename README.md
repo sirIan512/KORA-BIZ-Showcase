@@ -1,66 +1,72 @@
 <p align="center">
-  <img src="./KORA%20BIZ%20All-in-One%20Business%20Platform.png" width="350" alt="KORA BIZ Logo">
+  <img src="./kora-biz-logo.png" width="350" alt="KORA BIZ Logo">
 </p>
 
 <h1 align="center">KORA BIZ</h1>
 
 <p align="center">
-  Manage • Automate • Grow
+  <strong>Manage • Automate • Grow</strong>
 </p>
 
 <p align="center">
   A Product of KORA SAAS | KORA GROUP
 </p>
-# KORA BIZ
 
-### Smarter Business. Better Decisions.
-
-A business management software platform developed by KORA SAAS, under KORA GROUP.
-
-**Built in Uganda. Designed for global ambition.**
+<p align="center">
+  Built in Uganda. Designed for the World.
+</p>
 
 ---
 
-## Product Overview
+## About KORA BIZ
 
-KORA BIZ is designed to help businesses manage their daily operations, financial records, inventory, customers and business performance from a centralized digital workspace.
+KORA BIZ is an all-in-one business management software platform designed to help businesses manage, automate and grow their operations through technology.
 
-## The Problem
+## Product Showcase
 
-Many businesses struggle with:
+### Desktop Experience
 
-- Manual bookkeeping
-- Poor inventory management
-- Inaccurate financial records
-- Limited visibility into profits and expenses
-- Disorganized customer information
-- Fragmented business management tools
+<p align="center">
+  <img src="./desktop%20%281%29.png" width="900" alt="KORA BIZ Desktop">
+</p>
 
-## Our Solution
+### Mobile Experience
 
-KORA BIZ brings essential business management tools together into one integrated platform.
+<p align="center">
+  <img src="./mobile.png" width="700" alt="KORA BIZ Mobile">
+</p>
+
+Promotional previews illustrating the intended product experience.
+
+---
 
 ## Product Modules
 
 | Module | Intended Functionality |
 |---|---|
 | Dashboard | Business performance overview |
-| Accounting | Financial records and reporting |
-| Inventory | Stock management and monitoring |
-| Sales | Sales and transaction management |
+| Accounting | Financial management and reporting |
+| Inventory | Stock management |
+| Sales and POS | Transaction management |
 | CRM | Customer relationship management |
+| Suppliers | Purchasing and supplier management |
 | Analytics | Business performance insights |
 | AI Assistant | Intelligent business assistance |
-| Calendar | Business events and reminders |
-| Subscriptions | Business account and plan management |
+| Calendar | Business planning |
+| Notifications | Business reminders |
+| Subscriptions | Account and plan management |
+| Multi-Currency | International currency support |
+| Multi-Language | Regional language accessibility |
 
 ## Target Industries
 
-- Supermarkets and retail stores
+- Supermarkets
 - Restaurants
 - Pharmacies
+- Retail stores
 - Automotive businesses
-- Wholesalers and distributors
+- Wholesalers
+- Distribution companies
 - Small and medium-sized enterprises
 
 ## Technology Stack
@@ -73,47 +79,54 @@ KORA BIZ brings essential business management tools together into one integrated
 - GitHub
 - Netlify
 
-## Product Development Priorities
+## Development Priorities
 
 - Data security and privacy
-- Reliable financial calculations
-- Business data isolation
-- Responsive user interfaces
-- Scalable cloud infrastructure
-- User-friendly business workflows
+- Business automation
+- Reliable financial reporting
+- Scalable infrastructure
+- Responsive user experience
+- Artificial intelligence integration
 
 ## Product Status
 
-KORA BIZ is under active development and validation.
+Under active development and validation.
 
-Features are progressively tested and improved before production release.
+## Our Vision
 
-## Product Demonstration
+To empower businesses across Africa and beyond through innovative, accessible and reliable technology.
 
-[Explore KORA BIZ](https://mubangiziian.netlify.app/kora-biz.html)
-
-## About the Developer
+## Founder and Developer
 
 **Mubangizi Ian Mwesiga**
 
-Founder & CEO of KORA GROUP
+Founder and CEO — KORA GROUP
 
 Software Developer | SaaS Builder | Technology Entrepreneur
 
-[Official Developer Website](https://mubangiziian.netlify.app/)
+## Official Links
+
+- [Founder Website](https://mubangiziian.netlify.app/)
+- [KORA BIZ Product Page](https://mubangiziian.netlify.app/kora-biz.html)
+- [GitHub Profile](https://github.com/sirIan512)
+- [Contact Us](https://wa.me/256743477922)
 
 ## Intellectual Property
 
-Copyright 2026 KORA GROUP.
+Copyright © 2026 KORA GROUP.
 
 All rights reserved.
 
 This repository is a public product showcase.
-Commercial source code, internal infrastructure
-and confidential customer information are not included.
+Proprietary source code and confidential customer
+information are not included.
 
 ---
 
-**KORA BIZ — A KORA SAAS Product**
+<p align="center">
+  <strong>KORA BIZ — Manage. Automate. Grow.</strong>
+</p>
 
-Building technology. Solving problems. Creating value.
+<p align="center">
+  KORA SAAS | KORA GROUP
+</p>
